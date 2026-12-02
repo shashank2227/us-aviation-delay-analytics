@@ -54,15 +54,6 @@ An end-to-end aviation operations analytics platform built on **PostgreSQL**, **
 
 ---
 
-## Data Sources
-
-Raw datasets are excluded from version control due to size (~1.4 GB), while processed extracts are packaged inside `tableau/us_aviation_delay_analytics.twbx`:
-
-* **Flight Operations:** [US Bureau of Transportation Statistics (BTS) Airline On-Time Performance Database](https://www.transtats.bts.gov/) — 12 monthly files covering January–December 2025.
-* **Hub Weather:** [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api) — automated daily weather observations pulled via Python for the Top 20 busiest US hub airports.
-
----
-
 ## Repository Structure
 
 ```text
