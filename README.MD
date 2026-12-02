@@ -1,4 +1,3 @@
-```markdown
 # US Aviation Delay & Operational Bottleneck Analytics (2025)
 
 An end-to-end aviation operations analytics platform built on **PostgreSQL**, **Python**, and **Tableau**. The pipeline ingests ~7 million 2025 US Bureau of Transportation Statistics (BTS) flight records (~1.4 GB), enriches the Top 20 busiest US hubs with daily meteorological observations from the **Open-Meteo Historical Weather API**, models a B-Tree indexed Star Schema and four analytical marts, and delivers a 3-dashboard interactive Tableau suite.
@@ -128,6 +127,7 @@ python python/03_export_tableau_marts.py
 ## Author
 
 **Shashank Sinha** — Data Analytics & BI Portfolio
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shashank-sinha-428535198)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shashank2227@gmail.com)
 
